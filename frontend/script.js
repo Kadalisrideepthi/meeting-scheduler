@@ -1,6 +1,4 @@
-
 const API = "https://meeting-scheduler-ykt8.onrender.com/api";
-
 let token = "";
 let currentUser = null;
 
