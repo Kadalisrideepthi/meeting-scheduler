@@ -1,5 +1,5 @@
 
-const API = "http://localhost:5000/api";
+const API = "https://meeting-scheduler-ykt8.onrender.com/api";
 
 let token = "";
 let currentUser = null;
